@@ -1,0 +1,20 @@
+{
+  "name": "triangle",
+  "package": "triangle",
+  "version": "1.0.0",
+  "title": "مكتبة triangle — مكتبة triangle للغة APL للغة APL",
+  "description": "مكتبة triangle للغة APL. كلمات عربية للغة APL تلف حزمة triangle.",
+  "entry": "triangle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "triangle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "triangle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-triangle"
+}
